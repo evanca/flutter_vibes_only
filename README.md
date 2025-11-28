@@ -56,7 +56,7 @@ To go beyond the basics:
 
 ## 🎁 Raffle Prize Details
 
-The prize will be randomly assigned in a raffle. To qualify, you need to share a post on **ANY social media**. We will collect all submissions via **Google Form** — please share the link to your social media post [HERE](https://forms.gle/vha2zsBGCTZY5DLb9)!
+The prize will be randomly assigned in a raffle. To qualify, you need to share a post on **ANY social media**. We will collect all submissions via **Google Form** — please share the link to your social media post [HERE](https://forms.gle/jJaLTN4S9tAfKHCaA)!
 
 ### What to share: 
 Share what you built during the workshop (a live link or a short video). Use the hashtag **#FlutterVibesOnly** and tag Flutter and Friends (for example, on X: @flutternfriends).
