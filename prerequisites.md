@@ -8,11 +8,12 @@ To make the most of your time and enjoy the vibe during the workshop, please pre
 
 You’ll be working with an AI coding assistant such as:
 
-- ChatGPT (browser-based or app)
-- Firebase Studio (browser-based)
+- Google Antigravity https://antigravity.google/
+- GitHub Copilot in VS Code (requires Copilot plan - free or paid) https://code.visualstudio.com/docs/copilot/overview#_getting-started
+- Firebase Studio (browser-based) https://firebase.studio/
 - Cursor (IDE)
 - Claude Code (CLI)
-- Gemini (CLI, browser-based, or app)
+- Gemini (CLI, browser-based, or in Antigravity)
 - Or another tool you prefer
 
 Make sure your **free plan or subscription** gives you access to enough tokens for at least **2 hours of active coding**.
